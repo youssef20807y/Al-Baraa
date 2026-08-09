@@ -1,0 +1,50 @@
+import { useEffect } from 'react'
+import { X } from 'lucide-react'
+import { cn } from '@/utils/cn'
+
+interface ModalProps {
+  isOpen: boolean
+  onClose: () => void
+  children: React.ReactNode
+  className?: string
+}
+
+const Modal = ({ isOpen, onClose, children, className }: ModalProps) => {
+  useEffect(() => {
+    if (isOpen) {
+      document.body.style.overflow = 'hidden'
+    } else {
+      document.body.style.overflow = 'unset'
+    }
+    return () => {
+      document.body.style.overflow = 'unset'
+    }
+  }, [isOpen])
+
+  if (!isOpen) return null
+
+  return (
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
+      <div
+        className="absolute inset-0 bg-black/70 backdrop-blur-sm"
+        onClick={onClose}
+      />
+      <div
+        className={cn(
+          'relative bg-white rounded-2xl shadow-2xl max-w-4xl w-full max-h-[90vh] overflow-auto animate-scale-in',
+          className
+        )}
+      >
+        <button
+          onClick={onClose}
+          className="absolute top-4 left-4 p-2 text-primary-600 hover:text-primary-900 transition-colors z-10"
+        >
+          <X size={24} />
+        </button>
+        {children}
+      </div>
+    </div>
+  )
+}
+
+export default Modal
