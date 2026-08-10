@@ -65,12 +65,24 @@ const Gallery = () => {
               onClick={() => openLightbox(index)}
               whileHover={{ scale: 1.02 }}
               transition={{ duration: 0.3 }}
+              role="button"
+              tabIndex={0}
+              aria-label={`عرض صورة المطبخ ${index + 1}`}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault()
+                  openLightbox(index)
+                }
+              }}
             >
               <img
                 src={image}
-                alt={`Gallery image ${index + 1}`}
+                alt={`مطبخ ألماني فاخر ${index + 1} - البراء للمطابخ الألمانية`}
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 loading="lazy"
+                decoding="async"
+                width={400}
+                height={400}
               />
               <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                 <span className="text-white font-semibold">عرض</span>
@@ -87,7 +99,15 @@ const Gallery = () => {
           transition={{ duration: 0.6, delay: 0.2 }}
         >
           <button
-            onClick={() => window.location.href = '#contact'}
+            onClick={() => {
+              const element = document.querySelector('#contact')
+              if (element) {
+                element.scrollIntoView({
+                  behavior: 'smooth',
+                  block: 'start'
+                })
+              }
+            }}
             className="btn-primary"
           >
             عرض المعرض الكامل

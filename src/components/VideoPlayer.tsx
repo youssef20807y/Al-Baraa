@@ -51,30 +51,36 @@ const VideoPlayer = ({ src, poster, className }: VideoPlayerProps) => {
         muted={isMuted}
         className="w-full h-full object-contain max-h-[80vh]"
         onClick={togglePlay}
-      />
+        aria-label="فيديو مشروع مطبخ"
+      >
+        <track kind="captions" src="" label="الترجمة" srcLang="ar" />
+      </video>
       
       <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-4">
         <div className="flex items-center justify-between">
           <button
             onClick={togglePlay}
+            aria-label={isPlaying ? 'إيقاف التشغيل' : 'تشغيل الفيديو'}
             className="p-2 text-white hover:text-gold-400 transition-colors"
           >
-            {isPlaying ? <Pause size={24} /> : <Play size={24} />}
+            {isPlaying ? <Pause size={24} aria-hidden="true" /> : <Play size={24} aria-hidden="true" />}
           </button>
           
           <div className="flex items-center gap-2">
             <button
               onClick={toggleMute}
+              aria-label={isMuted ? 'تشغيل الصوت' : 'كتم الصوت'}
               className="p-2 text-white hover:text-gold-400 transition-colors"
             >
-              {isMuted ? <VolumeX size={24} /> : <Volume2 size={24} />}
+              {isMuted ? <VolumeX size={24} aria-hidden="true" /> : <Volume2 size={24} aria-hidden="true" />}
             </button>
             
             <button
               onClick={toggleFullscreen}
+              aria-label={isFullscreen ? 'الخروج من ملء الشاشة' : 'ملء الشاشة'}
               className="p-2 text-white hover:text-gold-400 transition-colors"
             >
-              {isFullscreen ? <Minimize size={24} /> : <Maximize size={24} />}
+              {isFullscreen ? <Minimize size={24} aria-hidden="true" /> : <Maximize size={24} aria-hidden="true" />}
             </button>
           </div>
         </div>

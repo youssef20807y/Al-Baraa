@@ -15,14 +15,22 @@ const CTA = () => {
           <Button
             variant="primary"
             size="lg"
-            onClick={() => window.location.href = '/contact'}
+            onClick={() => {
+              const element = document.querySelector('#contact')
+              if (element) {
+                element.scrollIntoView({
+                  behavior: 'smooth',
+                  block: 'start'
+                })
+              }
+            }}
           >
             تواصل معنا
           </Button>
           <Button
             variant="secondary"
             size="lg"
-            onClick={() => window.location.href = siteData.company.whatsappUrl}
+            onClick={() => window.open(siteData.company.whatsappUrl, '_blank', 'noopener,noreferrer')}
           >
             اطلب تصميمك
           </Button>

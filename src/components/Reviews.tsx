@@ -54,12 +54,13 @@ const Reviews = () => {
               variants={itemVariants}
               className="bg-white rounded-2xl shadow-lg p-6 border border-gray-100 hover:shadow-xl transition-shadow"
             >
-              <div className="flex items-center gap-1 mb-4">
+              <div className="flex items-center gap-1 mb-4" role="img" aria-label={`تقييم ${review.rating} من 5 نجوم`}>
                 {[...Array(5)].map((_, i) => (
                   <Star
                     key={i}
                     size={18}
                     className={i < review.rating ? 'text-gold-500 fill-gold-500' : 'text-gray-300'}
+                    aria-hidden="true"
                   />
                 ))}
               </div>
@@ -73,12 +74,12 @@ const Reviews = () => {
                   {review.name.charAt(0)}
                 </div>
                 <div>
-                  <h4 className="font-bold text-primary-900">{review.name}</h4>
+                  <h3 className="font-bold text-primary-900">{review.name}</h3>
                   <p className="text-sm text-primary-600">{review.location}</p>
                 </div>
               </div>
 
-              <Quote className="absolute top-4 right-4 text-primary-200 opacity-50" size={40} />
+              <Quote className="absolute top-4 right-4 text-primary-200 opacity-50" size={40} aria-hidden="true" />
             </motion.div>
           ))}
         </motion.div>
@@ -98,7 +99,7 @@ const Reviews = () => {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
-            <ExternalLink size={20} />
+            <ExternalLink size={20} aria-hidden="true" />
             عرض باقي التقييمات على Google Maps
           </motion.a>
         </motion.div>

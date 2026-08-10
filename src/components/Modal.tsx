@@ -24,10 +24,11 @@ const Modal = ({ isOpen, onClose, children, className }: ModalProps) => {
   if (!isOpen) return null
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="نافذة منبثقة">
       <div
         className="absolute inset-0 bg-black/70 backdrop-blur-sm"
         onClick={onClose}
+        aria-hidden="true"
       />
       <div
         className={cn(
@@ -37,9 +38,10 @@ const Modal = ({ isOpen, onClose, children, className }: ModalProps) => {
       >
         <button
           onClick={onClose}
+          aria-label="إغلاق النافذة"
           className="absolute top-4 left-4 p-2 text-primary-600 hover:text-primary-900 transition-colors z-10"
         >
-          <X size={24} />
+          <X size={24} aria-hidden="true" />
         </button>
         {children}
       </div>

@@ -41,24 +41,27 @@ const Lightbox = ({ images, initialIndex = 0, isOpen, onClose }: LightboxProps) 
           <>
             <button
               onClick={goToPrevious}
+              aria-label="الصورة السابقة"
               className="absolute right-4 top-1/2 -translate-y-1/2 p-3 bg-white/10 hover:bg-white/20 rounded-full text-white transition-colors"
             >
-              <ChevronRight size={32} />
+              <ChevronRight size={32} aria-hidden="true" />
             </button>
             <button
               onClick={goToNext}
+              aria-label="الصورة التالية"
               className="absolute left-4 top-1/2 -translate-y-1/2 p-3 bg-white/10 hover:bg-white/20 rounded-full text-white transition-colors"
             >
-              <ChevronLeft size={32} />
+              <ChevronLeft size={32} aria-hidden="true" />
             </button>
           </>
         )}
         
         <button
           onClick={toggleZoom}
+          aria-label={zoom === 1 ? 'تكبير الصورة' : 'تصغير الصورة'}
           className="absolute bottom-4 right-4 p-3 bg-white/10 hover:bg-white/20 rounded-full text-white transition-colors"
         >
-          {zoom === 1 ? <ZoomIn size={24} /> : <ZoomOut size={24} />}
+          {zoom === 1 ? <ZoomIn size={24} aria-hidden="true" /> : <ZoomOut size={24} aria-hidden="true" />}
         </button>
         
         {images.length > 1 && (
@@ -67,6 +70,8 @@ const Lightbox = ({ images, initialIndex = 0, isOpen, onClose }: LightboxProps) 
               <button
                 key={index}
                 onClick={() => setCurrentIndex(index)}
+                aria-label={`عرض الصورة ${index + 1}`}
+                aria-current={index === currentIndex}
                 className={`w-2 h-2 rounded-full transition-colors ${
                   index === currentIndex ? 'bg-white' : 'bg-white/50'
                 }`}

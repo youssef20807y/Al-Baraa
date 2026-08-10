@@ -1,0 +1,40 @@
+{
+  "name": "البراء للمطابخ الألمانية",
+  "short_name": "البراء للمطابخ",
+  "description": "خبراء تصميم وتنفيذ المطابخ الألمانية في السعودية. جودة ألمانية أصيلة، تصاميم عصرية، وتنفيذ دقيق.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#1a1a1a",
+  "orientation": "portrait",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "أعمالنا",
+      "url": "/#projects",
+      "description": "استعرض مشاريع المطابخ"
+    },
+    {
+      "name": "تواصل معنا",
+      "url": "/#contact",
+      "description": "تواصل معنا للحصول على عرض سعر"
+    }
+  ],
+  "categories": ["business", "shopping", "home"],
+  "screenshots": [
+    {
+      "src": "/images/IMG-20260809-WA0011.jpg",
+      "sizes": "1200x630",
+      "type": "image/jpeg"
+    }
+  ]
+}

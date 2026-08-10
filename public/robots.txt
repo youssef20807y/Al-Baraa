@@ -1,0 +1,45 @@
+# robots.txt للبراء للمطابخ الألمانية
+# يسمح لجميع محركات البحث بالزحف على الموقع
+
+User-agent: *
+Allow: /
+
+# منع الزحف على ملفات الإدارة
+Disallow: /admin/
+
+# منع الزحف على ملفات النظام
+Disallow: /src/
+Disallow: /node_modules/
+Disallow: /package.json
+Disallow: /package-lock.json
+Disallow: /vite.config.ts
+Disallow: /tsconfig.json
+Disallow: /tsconfig.node.json
+Disallow: /postcss.config.js
+Disallow: /tailwind.config.js
+Disallow: /README.md
+Disallow: /photos/
+Disallow: /videos/
+
+# خريطة الموقع
+Sitemap: https://al-baraa-eight.vercel.app/sitemap.xml
+
+# إعدادات خاصة بجوجل
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+# إعدادات خاصة ببينج
+User-agent: bingbot
+Allow: /
+Crawl-delay: 1
+
+# إعدادات خاصة بياندكس
+User-agent: Yandex
+Allow: /
+Crawl-delay: 2
+
+# إعدادات خاصة ببايدو
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 2

@@ -18,7 +18,7 @@ const Hero = () => {
         y: (e.clientY / window.innerHeight - 0.5) * 20,
       })
     }
-    window.addEventListener('mousemove', handleMouseMove)
+    window.addEventListener('mousemove', handleMouseMove, { passive: true })
     return () => window.removeEventListener('mousemove', handleMouseMove)
   }, [])
 
@@ -47,32 +47,46 @@ const Hero = () => {
   const handleNavigation = (link: string) => {
     // Handle different types of links
     if (link.startsWith('http')) {
-      window.open(link, '_blank')
+      window.open(link, '_blank', 'noopener,noreferrer')
     } else {
-      window.location.href = link
+      const element = document.querySelector(link)
+      if (element) {
+        element.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start'
+        })
+      }
     }
   }
 
   const getButtonIcon = (index: number) => {
-    if (index === 2) return <Phone size={20} className="ml-2" />
-    if (index === 3) return <MapPin size={20} className="ml-2" />
-    return <ArrowRight size={20} className="ml-2" />
+    if (index === 2) return <Phone size={20} className="ml-2" aria-hidden="true" />
+    if (index === 3) return <MapPin size={20} className="ml-2" aria-hidden="true" />
+    return <ArrowRight size={20} className="ml-2" aria-hidden="true" />
   }
 
   return (
     <>
       <MobileHeader />
-      <section className="relative h-screen min-h-[700px] flex items-center justify-center overflow-hidden pt-20 lg:pt-24">
+      <section className="relative h-screen min-h-[700px] flex items-center justify-center overflow-hidden pt-20 lg:pt-24" aria-label="القسم الرئيسي">
       {/* Background Image with Parallax */}
       <motion.div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url(${heroImage})` }}
+        className="absolute inset-0"
         animate={{
           x: mousePosition.x * 0.5,
           y: mousePosition.y * 0.5,
         }}
         transition={{ type: 'spring', damping: 30, stiffness: 100 }}
+        aria-hidden="true"
       >
+        <img
+          src={heroImage}
+          alt=""
+          className="w-full h-full object-cover object-center"
+          decoding="async"
+          width={1200}
+          height={800}
+        />
         <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/70 to-black/85" />
       </motion.div>
 
@@ -87,11 +101,12 @@ const Hero = () => {
           repeat: Infinity,
           ease: 'easeInOut',
         }}
+        aria-hidden="true"
       />
 
-      {/* Floating particles */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        {[...Array(30)].map((_, i) => (
+      {/* Floating particles - reduced for performance */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+        {[...Array(10)].map((_, i) => (
           <motion.div
             key={i}
             className="absolute w-2 h-2 bg-gold-400 rounded-full"
@@ -149,9 +164,11 @@ const Hero = () => {
               <motion.button
                 key={index}
                 onClick={() => handleNavigation(cta.link)}
+                aria-label={cta.text}
                 className={`
                   relative overflow-hidden group px-8 py-4 rounded-xl font-semibold text-lg
                   transition-all duration-300 transform hover:scale-105 active:scale-95
+                  focus:outline-none focus:ring-2 focus:ring-gold-400 focus:ring-offset-2 focus:ring-offset-black
                   ${isPrimary 
                     ? 'bg-gradient-to-r from-gold-500 to-gold-600 text-white shadow-lg shadow-gold-500/30 hover:shadow-gold-500/50' 
                     : isSecondary
@@ -179,6 +196,7 @@ const Hero = () => {
                       repeat: Infinity,
                       repeatDelay: 1,
                     }}
+                    aria-hidden="true"
                   />
                 )}
               </motion.button>
@@ -192,12 +210,14 @@ const Hero = () => {
           variants={itemVariants}
         >
           <div className="flex items-center gap-2">
-            <Phone size={16} className="text-gold-400" />
-            <span>{siteData.company.phone}</span>
+            <Phone size={16} className="text-gold-400" aria-hidden="true" />
+            <a href={`tel:${siteData.company.phone}`} className="hover:text-gold-400 transition-colors" aria-label={`اتصل بنا على الرقم ${siteData.company.phone}`}>
+              {siteData.company.phone}
+            </a>
           </div>
-          <div className="hidden sm:block w-1 h-1 bg-gray-500 rounded-full" />
+          <div className="hidden sm:block w-1 h-1 bg-gray-500 rounded-full" aria-hidden="true" />
           <div className="flex items-center gap-2">
-            <MapPin size={16} className="text-gold-400" />
+            <MapPin size={16} className="text-gold-400" aria-hidden="true" />
             <span>السعودية</span>
           </div>
         </motion.div>

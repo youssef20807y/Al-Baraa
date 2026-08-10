@@ -16,13 +16,14 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-lg font-bold mb-4">روابط سريعة</h4>
+            <h3 className="text-lg font-bold mb-4">روابط سريعة</h3>
             <ul className="space-y-2">
               {siteData.navLinks.map((link: { title: string; link: string }) => (
                 <li key={link.link}>
                   <a
                     href={link.link}
                     className="text-primary-300 hover:text-gold-400 transition-colors"
+                    aria-label={link.title}
                   >
                     {link.title}
                   </a>
@@ -33,10 +34,10 @@ const Footer = () => {
 
           {/* Contact Info */}
           <div>
-            <h4 className="text-lg font-bold mb-4">تواصل معنا</h4>
+            <h3 className="text-lg font-bold mb-4">تواصل معنا</h3>
             <ul className="space-y-3">
               <li className="flex items-start gap-3">
-                <Phone className="text-gold-400 mt-1" size={20} />
+                <Phone className="text-gold-400 mt-1" size={20} aria-hidden="true" />
                 <div>
                   <a
                     href={`tel:${siteData.company.phone}`}
@@ -47,7 +48,7 @@ const Footer = () => {
                 </div>
               </li>
               <li className="flex items-start gap-3">
-                <MapPin className="text-gold-400 mt-1" size={20} />
+                <MapPin className="text-gold-400 mt-1" size={20} aria-hidden="true" />
                 <span className="text-primary-300">
                   المملكة العربية السعودية
                 </span>

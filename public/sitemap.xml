@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  
+  <!-- الصفحة الرئيسية -->
+  <url>
+    <loc>https://al-baraa-eight.vercel.app/</loc>
+    <lastmod>2026-08-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0011.jpg</image:loc>
+      <image:title>مطبخ ألماني فاخر - البراء للمطابخ الألمانية</image:title>
+      <image:caption>تصميم وتنفيذ مطابخ ألمانية بجودة عالية</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0012.jpg</image:loc>
+      <image:title>تصميم مطبخ عصري - البراء للمطابخ الألمانية</image:title>
+      <image:caption>تصاميم مطابخ عصرية تجمع بين الأناقة والجودة</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0013.jpg</image:loc>
+      <image:title>مطبخ ألماني كلاسيكي - البراء للمطابخ الألمانية</image:title>
+      <image:caption>مطابخ ألمانية بتصميم كلاسيكي فاخر</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0014.jpg</image:loc>
+      <image:title>مطبخ حديث بتصميم أنيق - البراء للمطابخ الألمانية</image:title>
+      <image:caption>حلول تخزين ذكية وتصاميم عصرية للمطابخ</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0015.jpg</image:loc>
+      <image:title>مطبخ فاخر - البراء للمطابخ الألمانية</image:title>
+      <image:caption>تشطيبات فاخرة تضفي لمسة من الفخامة</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0016.jpg</image:loc>
+      <image:title>تصميم مطبخ ألماني - البراء للمطابخ الألمانية</image:title>
+      <image:caption>جودة ألمانية أصيلة في تصميم المطابخ</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0017.jpg</image:loc>
+      <image:title>مطبخ عصري - البراء للمطابخ الألمانية</image:title>
+      <image:caption>تصاميم عصرية تواكب أحدث الاتجاهات العالمية</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0018.jpg</image:loc>
+      <image:title>مطبخ ألماني حديث - البراء للمطابخ الألمانية</image:title>
+      <image:caption>تنفيذ احترافي بدقة عالية وجودة متميزة</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0019.jpg</image:loc>
+      <image:title>تصميم مطبخ فاخر - البراء للمطابخ الألمانية</image:title>
+      <image:caption>تصاميم مخصصة تناسب احتياجاتك وتفضيلاتك</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0020.jpg</image:loc>
+      <image:title>مطبخ بتصميم أنيق - البراء للمطابخ الألمانية</image:title>
+      <image:caption>حلول عملية تناسب الاستخدام اليومي</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0021.jpg</image:loc>
+      <image:title>مطبخ ألماني فاخر - البراء للمطابخ الألمانية</image:title>
+      <image:caption>أفضل الخامات والمواد في تنفيذ المطابخ</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0022.jpg</image:loc>
+      <image:title>تصميم مطبخ عصري - البراء للمطابخ الألمانية</image:title>
+      <image:caption>اهتمام بأدق التفاصيل في التصميم والتنفيذ</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0023.jpg</image:loc>
+      <image:title>مطبخ حديث - البراء للمطابخ الألمانية</image:title>
+      <image:caption>تجربة تصميم متكاملة من البداية للنهاية</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0024.jpg</image:loc>
+      <image:title>مطبخ ألماني - البراء للمطابخ الألمانية</image:title>
+      <image:caption>تصاميم ألمانية أصيلة تجمع بين الأناقة والجودة</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0025.jpg</image:loc>
+      <image:title>تصميم مطبخ - البراء للمطابخ الألمانية</image:title>
+      <image:caption>تصاميم ذكية لاستغلال المساحة بشكل مثالي</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0026.jpg</image:loc>
+      <image:title>مطبخ فاخر - البراء للمطابخ الألمانية</image:title>
+      <image:caption>تشطيبات فاخرة وجودة عالية في التنفيذ</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0027.jpg</image:loc>
+      <image:title>مطبخ عصري - البراء للمطابخ الألمانية</image:title>
+      <image:caption>تصاميم حديثة تواكب أحدث الاتجاهات العالمية</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0028.jpg</image:loc>
+      <image:title>مطبخ ألماني حديث - البراء للمطابخ الألمانية</image:title>
+      <image:caption>جودة عالية ودقة في التفاصيل</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0029.jpg</image:loc>
+      <image:title>تصميم مطبخ فاخر - البراء للمطابخ الألمانية</image:title>
+      <image:caption>أفضل حلول المطابخ التي تلبي تطلعات عملائنا</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0030.jpg</image:loc>
+      <image:title>مطبخ أنيق - البراء للمطابخ الألمانية</image:title>
+      <image:caption>تصاميم تجمع بين الأناقة والعملية</image:caption>
+    </image:image>
+    
+    <!-- فيديوهات الموقع -->
+    <video:video>
+      <video:thumbnail_loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0011.jpg</video:thumbnail_loc>
+      <video:title>فيديو مطبخ ألماني - البراء للمطابخ الألمانية</video:title>
+      <video:description>شاهد جودة المطابخ الألمانية من البراء للمطابخ الألمانية</video:description>
+      <video:content_loc>https://al-baraa-eight.vercel.app/videos/VID-20260809-WA0008.mp4</video:content_loc>
+      <video:player_loc allow_embed="yes">https://al-baraa-eight.vercel.app/videos/VID-20260809-WA0008.mp4</video:player_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-08-09</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0012.jpg</video:thumbnail_loc>
+      <video:title>فيديو تصميم مطبخ - البراء للمطابخ الألمانية</video:title>
+      <video:description>تصاميم مطابخ عصرية من البراء للمطابخ الألمانية</video:description>
+      <video:content_loc>https://al-baraa-eight.vercel.app/videos/VID-20260809-WA0009.mp4</video:content_loc>
+      <video:player_loc allow_embed="yes">https://al-baraa-eight.vercel.app/videos/VID-20260809-WA0009.mp4</video:player_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-08-09</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://al-baraa-eight.vercel.app/images/IMG-20260809-WA0013.jpg</video:thumbnail_loc>
+      <video:title>فيديو مطبخ فاخر - البراء للمطابخ الألمانية</video:title>
+      <video:description>مطابخ فاخرة بجودة ألمانية من البراء</video:description>
+      <video:content_loc>https://al-baraa-eight.vercel.app/videos/VID-20260809-WA0010.mp4</video:content_loc>
+      <video:player_loc allow_embed="yes">https://al-baraa-eight.vercel.app/videos/VID-20260809-WA0010.mp4</video:player_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-08-09</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  
+  <!-- أقسام الموقع -->
+  <url>
+    <loc>https://al-baraa-eight.vercel.app/#about</loc>
+    <lastmod>2026-08-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://al-baraa-eight.vercel.app/#services</loc>
+    <lastmod>2026-08-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://al-baraa-eight.vercel.app/#projects</loc>
+    <lastmod>2026-08-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://al-baraa-eight.vercel.app/#videos</loc>
+    <lastmod>2026-08-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://al-baraa-eight.vercel.app/#gallery</loc>
+    <lastmod>2026-08-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://al-baraa-eight.vercel.app/#reviews</loc>
+    <lastmod>2026-08-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://al-baraa-eight.vercel.app/#location</loc>
+    <lastmod>2026-08-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://al-baraa-eight.vercel.app/#contact</loc>
+    <lastmod>2026-08-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+</urlset>

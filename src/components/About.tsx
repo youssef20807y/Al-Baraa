@@ -1,6 +1,6 @@
 import { siteData } from '@/data/siteData'
 import Card from './Card'
-import { Award, Target, Eye, Heart } from 'lucide-react'
+import { Award, Clock, ShieldCheck, Heart } from 'lucide-react'
 import { motion } from 'framer-motion'
 
 const About = () => {
@@ -42,6 +42,10 @@ const About = () => {
               src={siteData.images[0] || '/images/placeholder.jpg'}
               alt="البراء للمطابخ الألمانية"
               className="rounded-2xl shadow-2xl w-full"
+              loading="lazy"
+              decoding="async"
+              width={800}
+              height={600}
               whileHover={{ scale: 1.02 }}
               transition={{ duration: 0.3 }}
             />
@@ -52,8 +56,8 @@ const About = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.3 }}
             >
-              <p className="text-3xl font-bold">جودة</p>
-              <p className="text-sm">ألمانية</p>
+              <p className="text-3xl font-bold">خبرة 20 سنة</p>
+              <p className="text-sm">ضمان 10 سنوات</p>
             </motion.div>
           </motion.div>
 
@@ -80,11 +84,11 @@ const About = () => {
                 >
                   <Card className="p-6 hover:border-gold-400">
                     <div className="flex items-start gap-4">
-                      <div className="p-3 bg-gold-100 rounded-lg text-gold-600">
-                        {index === 0 && <Award size={24} />}
-                        {index === 1 && <Target size={24} />}
-                        {index === 2 && <Eye size={24} />}
-                        {index === 3 && <Heart size={24} />}
+                      <div className="p-3 bg-gold-100 rounded-lg text-gold-600" aria-hidden="true">
+                        {index === 0 && <Award size={24} aria-hidden="true" />}
+                        {index === 1 && <Clock size={24} aria-hidden="true" />}
+                        {index === 2 && <ShieldCheck size={24} aria-hidden="true" />}
+                        {index === 3 && <Heart size={24} aria-hidden="true" />}
                       </div>
                       <div>
                         <h4 className="font-bold text-primary-900 mb-2">{value.title}</h4>

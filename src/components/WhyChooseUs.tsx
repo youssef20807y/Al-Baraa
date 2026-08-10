@@ -53,8 +53,8 @@ const WhyChooseUs = () => {
             <motion.div key={item.id} variants={itemVariants}>
               <Card className="p-8 bg-primary-800 border-primary-700 hover:border-gold-400">
                 <div className="flex items-start gap-4">
-                  <div className="p-3 bg-gold-600 rounded-lg text-white flex-shrink-0">
-                    <CheckCircle size={24} />
+                  <div className="p-3 bg-gold-600 rounded-lg text-white flex-shrink-0" aria-hidden="true">
+                    <CheckCircle size={24} aria-hidden="true" />
                   </div>
                   <div>
                     <h3 className="text-xl font-bold mb-4">{item.title}</h3>

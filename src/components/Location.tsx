@@ -56,12 +56,13 @@ const Location = () => {
           <motion.div className="lg:col-span-2" variants={itemVariants}>
             <div className="rounded-2xl overflow-hidden shadow-xl h-[400px] lg:h-[500px]">
               <iframe
-                src="https://www.openstreetmap.org/export/embed.html?bbox=39.92%2C21.468%2C39.942%2C21.473&amp;layer=mapnik&amp;marker=21.47075%2C39.93133"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=39.92%2C21.468%2C39.942%2C21.473&layer=mapnik&marker=21.47075%2C39.93133"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
                 allowFullScreen
                 loading="lazy"
+                title="خريطة موقع البراء للمطابخ الألمانية"
               />
             </div>
           </motion.div>
@@ -76,8 +77,8 @@ const Location = () => {
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
             >
-              <div className="p-3 bg-primary-100 rounded-lg text-primary-900">
-                <MapPin size={24} />
+              <div className="p-3 bg-primary-100 rounded-lg text-primary-900" aria-hidden="true">
+                <MapPin size={24} aria-hidden="true" />
               </div>
               <div>
                 <h3 className="font-bold text-primary-900">فتح في Google Maps</h3>
@@ -93,8 +94,8 @@ const Location = () => {
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
             >
-              <div className="p-3 bg-gold-100 rounded-lg text-gold-600">
-                <Navigation size={24} />
+              <div className="p-3 bg-gold-100 rounded-lg text-gold-600" aria-hidden="true">
+                <Navigation size={24} aria-hidden="true" />
               </div>
               <div>
                 <h3 className="font-bold text-primary-900">الحصول على الاتجاهات</h3>
@@ -111,12 +112,13 @@ const Location = () => {
                   })
                 }
               }}
+              aria-label="مشاركة الموقع"
               className="flex items-center gap-4 p-6 bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow border border-primary-200 w-full"
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
             >
-              <div className="p-3 bg-primary-100 rounded-lg text-primary-900">
-                <Share2 size={24} />
+              <div className="p-3 bg-primary-100 rounded-lg text-primary-900" aria-hidden="true">
+                <Share2 size={24} aria-hidden="true" />
               </div>
               <div>
                 <h3 className="font-bold text-primary-900">مشاركة الموقع</h3>
@@ -126,12 +128,13 @@ const Location = () => {
 
             <motion.button
               onClick={copyAddress}
+              aria-label="نسخ عنوان الموقع"
               className="flex items-center gap-4 p-6 bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow border border-primary-200 w-full"
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
             >
-              <div className="p-3 bg-gold-100 rounded-lg text-gold-600">
-                <Copy size={24} />
+              <div className="p-3 bg-gold-100 rounded-lg text-gold-600" aria-hidden="true">
+                <Copy size={24} aria-hidden="true" />
               </div>
               <div>
                 <h3 className="font-bold text-primary-900">نسخ العنوان</h3>

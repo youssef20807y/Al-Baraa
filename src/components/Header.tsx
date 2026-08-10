@@ -97,6 +97,7 @@ const Header = () => {
               gap-8
               mx-auto
             "
+            aria-label="القائمة الرئيسية"
           >
             {siteData.navLinks.map(
               (
@@ -108,6 +109,7 @@ const Header = () => {
                 <motion.a
                   key={link.link}
                   href={link.link}
+                  aria-label={link.title}
                   className={`
                     relative
                     py-2
@@ -173,7 +175,10 @@ const Header = () => {
                 variant="gold"
                 size="sm"
                 onClick={() => {
-                  window.location.href = '#contact'
+                  document.querySelector('#contact')?.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                  })
                 }}
               >
                 تواصل معنا

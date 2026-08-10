@@ -1,16 +1,25 @@
+import { lazy, Suspense } from 'react'
 import Header from './components/Header'
-import Hero from './components/Hero'
-import About from './components/About'
-import Services from './components/Services'
-import Projects from './components/Projects'
-import Videos from './components/Videos'
-import WhyChooseUs from './components/WhyChooseUs'
-import Gallery from './components/Gallery'
-import Reviews from './components/Reviews'
-import Location from './components/Location'
-import Contact from './components/Contact'
-import CTA from './components/CTA'
-import Footer from './components/Footer'
+
+const Hero = lazy(() => import('./components/Hero'))
+const About = lazy(() => import('./components/About'))
+const Services = lazy(() => import('./components/Services'))
+const Projects = lazy(() => import('./components/Projects'))
+const Videos = lazy(() => import('./components/Videos'))
+const WhyChooseUs = lazy(() => import('./components/WhyChooseUs'))
+const Gallery = lazy(() => import('./components/Gallery'))
+const Reviews = lazy(() => import('./components/Reviews'))
+const Location = lazy(() => import('./components/Location'))
+const Contact = lazy(() => import('./components/Contact'))
+const CTA = lazy(() => import('./components/CTA'))
+const Footer = lazy(() => import('./components/Footer'))
+
+// Loading fallback component
+const SectionLoader = () => (
+  <div className="min-h-[200px] flex items-center justify-center">
+    <div className="w-10 h-10 border-4 border-gold-500 border-t-transparent rounded-full animate-spin" role="status" aria-label="جارٍ التحميل" />
+  </div>
+)
 
 function App() {
   return (
@@ -18,40 +27,64 @@ function App() {
       <Header />
       <main>
         <section id="hero">
-          <Hero />
+          <Suspense fallback={<SectionLoader />}>
+            <Hero />
+          </Suspense>
         </section>
         <section id="about">
-          <About />
+          <Suspense fallback={<SectionLoader />}>
+            <About />
+          </Suspense>
         </section>
         <section id="services">
-          <Services />
+          <Suspense fallback={<SectionLoader />}>
+            <Services />
+          </Suspense>
         </section>
         <section id="projects">
-          <Projects />
+          <Suspense fallback={<SectionLoader />}>
+            <Projects />
+          </Suspense>
         </section>
         <section id="videos">
-          <Videos />
+          <Suspense fallback={<SectionLoader />}>
+            <Videos />
+          </Suspense>
         </section>
         <section id="why-choose-us">
-          <WhyChooseUs />
+          <Suspense fallback={<SectionLoader />}>
+            <WhyChooseUs />
+          </Suspense>
         </section>
         <section id="gallery">
-          <Gallery />
+          <Suspense fallback={<SectionLoader />}>
+            <Gallery />
+          </Suspense>
         </section>
         <section id="reviews">
-          <Reviews />
+          <Suspense fallback={<SectionLoader />}>
+            <Reviews />
+          </Suspense>
         </section>
         <section id="location">
-          <Location />
+          <Suspense fallback={<SectionLoader />}>
+            <Location />
+          </Suspense>
         </section>
         <section id="contact">
-          <Contact />
+          <Suspense fallback={<SectionLoader />}>
+            <Contact />
+          </Suspense>
         </section>
         <section id="cta">
-          <CTA />
+          <Suspense fallback={<SectionLoader />}>
+            <CTA />
+          </Suspense>
         </section>
       </main>
-      <Footer />
+      <Suspense fallback={<SectionLoader />}>
+        <Footer />
+      </Suspense>
     </div>
   )
 }

@@ -78,8 +78,9 @@ const Services = () => {
                     className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-gold-100 to-gold-200 rounded-2xl flex items-center justify-center text-gold-600 group-hover:from-gold-500 group-hover:to-gold-600 group-hover:text-white transition-all duration-300"
                     whileHover={{ rotate: 360, scale: 1.1 }}
                     transition={{ duration: 0.6 }}
+                    aria-hidden="true"
                   >
-                    <Icon size={32} />
+                    <Icon size={32} aria-hidden="true" />
                   </motion.div>
                   <h3 className="text-xl font-bold text-primary-900 mb-3 group-hover:text-gold-600 transition-colors">
                     {service.title}

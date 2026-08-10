@@ -81,12 +81,13 @@ const Projects = () => {
             animate={{ rotate: [0, 10, -10, 0] }}
             transition={{ duration: 2, repeat: Infinity, repeatDelay: 3 }}
           >
-            <Filter className="text-primary-600" size={20} />
+            <Filter className="text-primary-600" size={20} aria-hidden="true" />
           </motion.div>
           {categories.map((category) => (
             <motion.button
               key={category.id}
               onClick={() => setSelectedCategory(category.id)}
+              aria-pressed={selectedCategory === category.id}
               className={`px-6 py-2 rounded-full font-medium transition-all ${
                 selectedCategory === category.id
                   ? 'bg-gradient-to-r from-primary-900 to-primary-800 text-white shadow-lg shadow-primary-900/30'
@@ -123,8 +124,12 @@ const Projects = () => {
                   <div className="relative aspect-[4/3] overflow-hidden">
                     <motion.img
                       src={project.images[0]}
-                      alt={project.title}
+                      alt={`${project.title} - البراء للمطابخ الألمانية`}
                       className="w-full h-full object-cover"
+                      loading="lazy"
+                      decoding="async"
+                      width={600}
+                      height={450}
                       whileHover={{ scale: 1.1 }}
                       transition={{ duration: 0.5 }}
                     />
@@ -135,6 +140,7 @@ const Projects = () => {
                     >
                       <motion.button
                         onClick={() => openLightbox(project.images, 0)}
+                        aria-label={`عرض معرض ${project.title}`}
                         className="px-6 py-3 bg-gradient-to-r from-gold-500 to-gold-600 text-white rounded-xl font-semibold shadow-lg shadow-gold-500/30"
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}

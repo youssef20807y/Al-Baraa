@@ -87,6 +87,9 @@ const MobileHeader = () => {
           {/* Menu Toggle */}
           <motion.button
             onClick={() => setIsOpen(!isOpen)}
+            aria-label={isOpen ? 'إغلاق القائمة' : 'فتح القائمة'}
+            aria-expanded={isOpen}
+            aria-controls="mobile-menu"
             className={`p-2 rounded-lg ${
               isScrolled ? 'text-primary-900 bg-primary-100' : 'text-white bg-white/10'
             }`}
@@ -101,7 +104,7 @@ const MobileHeader = () => {
                   exit={{ rotate: 90, opacity: 0 }}
                   transition={{ duration: 0.2 }}
                 >
-                  <X size={24} />
+                  <X size={24} aria-hidden="true" />
                 </motion.div>
               ) : (
                 <motion.div
@@ -111,7 +114,7 @@ const MobileHeader = () => {
                   exit={{ rotate: -90, opacity: 0 }}
                   transition={{ duration: 0.2 }}
                 >
-                  <Menu size={24} />
+                  <Menu size={24} aria-hidden="true" />
                 </motion.div>
               )}
             </AnimatePresence>
@@ -122,13 +125,14 @@ const MobileHeader = () => {
         <AnimatePresence>
           {isOpen && (
             <motion.div
+              id="mobile-menu"
               variants={menuVariants}
               initial="closed"
               animate="open"
               exit="closed"
               className="bg-white overflow-hidden"
             >
-              <nav className="px-4 py-2">
+              <nav className="px-4 py-2" aria-label="القائمة الرئيسية">
                 {siteData.navLinks.map((link, index) => (
                   <motion.a
                     key={link.link}
@@ -139,7 +143,7 @@ const MobileHeader = () => {
                     className="flex items-center justify-between py-3 px-4 text-primary-900 font-medium border-b border-gray-100 last:border-0 hover:bg-gray-50 rounded-lg transition-colors"
                   >
                     <span>{link.title}</span>
-                    <ChevronDown size={16} className="text-gold-600" />
+                    <ChevronDown size={16} className="text-gold-600" aria-hidden="true" />
                   </motion.a>
                 ))}
               </nav>
